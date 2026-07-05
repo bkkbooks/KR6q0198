@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0198_000.yaml, hash: 'sha256:25eb24a88e03312d1424afdcd759122a5bbb0734517b2505c2d4d44a010568d8'}
-  - {seq: 8, filename: KR6q0198_008.yaml, hash: 'sha256:3b73f3741083edec691862b6f1355f05a53d11ee58e3501940cc95691d86f76b'}
+  - {seq: 0, filename: KR6q0198_000.yaml, hash: 'sha256:c43b2be2b6bd03514d3f215e8d311c3f9f50dbfd8010523f08cc73721a6e8260'}
+  - {seq: 8, filename: KR6q0198_008.yaml, hash: 'sha256:40aa863c97808c436e7c1c583740529bc84db5402adfde8a70bd01472b95e11e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0198_000.markers.yaml, hash: 'sha256:69f61ec9afcc8d5575f7fae840587e079465feb4a9d8c10d147df49a5450dcac'}
-  - {seq: 8, role: markers, filename: assets/KR6q0198_008.markers.yaml, hash: 'sha256:231df3dc564855bec04c2d6ea60a536dd3f2e4b5f73a8cf8a20e568688fcafbb'}
+  - {seq: 0, role: markers, filename: assets/KR6q0198_000.markers.yaml, hash: 'sha256:674058b85e08161cc7139080359e936ae67ae286973de01b03d9365fa8e1da55'}
+  - {seq: 8, role: markers, filename: assets/KR6q0198_008.markers.yaml, hash: 'sha256:b0a26f89afd6a93d1d412d842bf3d7b65f5c097622935178a2bd18fd70ab2dfd'}
 table_of_contents:
 - ref:
     seq: 0
@@ -667,7 +667,4 @@ table_of_contents:
   label: 雲山發願文
   type: mulu
   level: 1
-hash: sha256:aaa8ca300b44939c94d20f05afbc35af48b8380b1cfae85dc80a3dbfe1de8605
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a7900b9922503974fc913971b8ba122c18fed9f5bb176efd9a601fbcbfbb7bf1
