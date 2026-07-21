@@ -19,17 +19,17 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0198_000-J.yaml, hash: 'sha256:c43b2be2b6bd03514d3f215e8d311c3f9f50dbfd8010523f08cc73721a6e8260'}
+  - {seq: 0, filename: KR6q0198_000-J.yaml, hash: 'sha256:2e5d78cabefd7eefe66204e6e34ef012a3f11d994b7950dc190a0a4e20373527'}
   - {seq: 8, filename: KR6q0198_008-J.yaml, hash: 'sha256:40aa863c97808c436e7c1c583740529bc84db5402adfde8a70bd01472b95e11e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0198_000-J.markers.yaml, hash: 'sha256:df2786ea187b787f47b9f7a5bfab1efe173b4654d7db15774d0e0a4eb17a550c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0198_000-J.markers.yaml, hash: 'sha256:9b29c7a53c6fc6931534223082a32be74752249f0759b0f018f5feaddc9dbd62'}
   - {seq: 8, role: markers, filename: assets/KR6q0198_008-J.markers.yaml, hash: 'sha256:9cfd0533379f8e89554478b1c6a968a28a0ba51c993db6d510f8577c8dfac485'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0198_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 妙峰山開山善知識徹庸禪師小傳
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0198_J_000-mulu-2
     span:
-    - front
+    - body
     - 334
     - 334
   label: 谷響集序
@@ -665,4 +665,4 @@ table_of_contents:
   label: 雲山發願文
   type: mulu
   level: 1
-hash: sha256:3b0a5f59d643b6bcefc8b5b6d4c7984e1c631a8830272ea4be120fbd84ef7d97
+hash: sha256:23da667c413bbc59d3c1d2d5197e3388065c69f8c3884e27d21e043e608cddc3

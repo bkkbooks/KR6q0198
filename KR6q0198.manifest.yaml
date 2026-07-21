@@ -21,17 +21,17 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0198_000.yaml, hash: 'sha256:1f4621457ed5dbf88b65d44caed1806a3a000d10ea6cffad3cc36d4196331547'}
+  - {seq: 0, filename: KR6q0198_000.yaml, hash: 'sha256:b2d938b41c9c649a71df71cff472f1efe764374d75496aecd1a6099a27265ede'}
   - {seq: 8, filename: KR6q0198_008.yaml, hash: 'sha256:bcf635972f240815307e90f5f25e702c5b45a8d99750b61fc393ff18b14bb41f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0198_000.markers.yaml, hash: 'sha256:62541063a7173d3b5f51692ee65484febccb832ebc15582b7f8b2c75ce2a9c38'}
+  - {seq: 0, role: markers, filename: assets/KR6q0198_000.markers.yaml, hash: 'sha256:4a0015ae38ac12471106385bda3b22c1e049b95341194729bf8df730f53383db'}
   - {seq: 8, role: markers, filename: assets/KR6q0198_008.markers.yaml, hash: 'sha256:19c9642ee4d0c41ea6a77acdcf4069db189121284837faa7afb2c438d561a056'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0198_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 妙峰山開山善知識徹庸禪師小傳
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0198_J_000-mulu-2
     span:
-    - front
+    - body
     - 334
     - 334
   label: 谷響集序
@@ -667,7 +667,7 @@ table_of_contents:
   label: 雲山發願文
   type: mulu
   level: 1
-hash: sha256:63559863a4bf5a2bb8039d53eda48ecd86b48e3f23424908a1cba467a1052e02
+hash: sha256:ab276c3fe8ab2eaec26510eba28a366c53109ab6c38ae59b7e8e5e0bc9c4c587
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
